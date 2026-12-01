@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-29T21:05:46.587281",
+  "last_run": "2026-12-01T03:27:49.000670",
   "editais": {
     "55cfcb92d432fd80c7e880f0b4ed3bb1": {
       "titulo": "Campanha Quero Tocar – Festival Rock Sertão 25 Anos",
@@ -2671,6 +2671,19 @@
         "timezone": "America/Fortaleza"
       },
       "notas": ""
+    },
+    "b93c9adcc8868802d57a3c561b35aa39": {
+      "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 002/2026 – APOIO À MANUTENÇÃO, CONTINUIDADE E FORTALECIMENTO DA TRADIÇÃO DE BANDA DE MÚSICA NO MUNICÍPIO DE MISSÃO VELHA/CE – PNAB – CICLO II",
+      "fonte": "Mapa Cultural CE",
+      "url": "https://mapacultural.secult.ce.gov.br/oportunidade/8582",
+      "encontrado_em": "2026-12-01",
+      "status": "notificado",
+      "prazo": {
+        "date": "2026-12-07 23:59:00.000000",
+        "timezone_type": 3,
+        "timezone": "America/Fortaleza"
+      },
+      "notas": ""
     }
   },
   "monitoramentos": {
@@ -2679,29 +2692,29 @@
       "fonte": "Secult-PB",
       "adicionado_em": "2026-03-27",
       "status": "pagina_alterada",
-      "hash_conteudo": "28b68e8d4cc7fda2238b8507ae6e22af"
+      "hash_conteudo": "238a8111e59a7e4cc001c1906c549eb7"
     }
   },
   "erros_ultima_execucao": [
     {
       "fonte": "Instituto Energisa",
       "erro": "Falha ao acessar Instituto Energisa",
-      "timestamp": "2026-11-29T21:05:02.859481"
+      "timestamp": "2026-12-01T03:27:07.705690"
     },
     {
       "fonte": "FUNJOPE",
       "erro": "Falha ao acessar FUNJOPE",
-      "timestamp": "2026-11-29T21:05:07.215264"
+      "timestamp": "2026-12-01T03:27:12.332649"
     },
     {
       "fonte": "Secult-PE",
       "erro": "Falha ao acessar Secult-PE",
-      "timestamp": "2026-11-29T21:05:10.397211"
+      "timestamp": "2026-12-01T03:27:14.437193"
     },
     {
       "fonte": "Mapa Cultural PE",
       "erro": "Falha ao acessar API Mapa Cultural PE",
-      "timestamp": "2026-11-29T21:05:41.369957"
+      "timestamp": "2026-12-01T03:27:44.779498"
     }
   ]
 }
