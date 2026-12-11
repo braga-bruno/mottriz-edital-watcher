@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-10T03:52:25.428555",
+  "last_run": "2026-12-11T06:20:01.441583",
   "editais": {
     "55cfcb92d432fd80c7e880f0b4ed3bb1": {
       "titulo": "Campanha Quero Tocar – Festival Rock Sertão 25 Anos",
@@ -2744,29 +2744,29 @@
       "fonte": "Secult-PB",
       "adicionado_em": "2026-03-27",
       "status": "pagina_alterada",
-      "hash_conteudo": "0fc1d4b39892240cc7a015bafbb9e73a"
+      "hash_conteudo": "be5dfffbf48c047921bee3e4e8e250cb"
     }
   },
   "erros_ultima_execucao": [
     {
       "fonte": "Instituto Energisa",
       "erro": "Falha ao acessar Instituto Energisa",
-      "timestamp": "2026-12-10T03:51:38.989926"
+      "timestamp": "2026-12-11T06:19:18.369521"
     },
     {
       "fonte": "FUNJOPE",
       "erro": "Falha ao acessar FUNJOPE",
-      "timestamp": "2026-12-10T03:51:43.742911"
+      "timestamp": "2026-12-11T06:19:22.383129"
     },
     {
       "fonte": "Secult-PE",
       "erro": "Falha ao acessar Secult-PE",
-      "timestamp": "2026-12-10T03:51:46.469038"
+      "timestamp": "2026-12-11T06:19:24.468565"
     },
     {
       "fonte": "Mapa Cultural PE",
       "erro": "Falha ao acessar API Mapa Cultural PE",
-      "timestamp": "2026-12-10T03:52:17.249062"
+      "timestamp": "2026-12-11T06:19:54.783409"
     }
   ]
 }
