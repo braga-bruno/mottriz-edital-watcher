@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-14T04:06:05.482131",
+  "last_run": "2026-12-15T10:29:17.502111",
   "editais": {
     "55cfcb92d432fd80c7e880f0b4ed3bb1": {
       "titulo": "Campanha Quero Tocar – Festival Rock Sertão 25 Anos",
@@ -2771,6 +2771,32 @@
         "timezone": "Etc/GMT+3"
       },
       "notas": ""
+    },
+    "3e51012ba2b48c8e1bb4dc6f80a4875c": {
+      "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 002/2026 - FESTIVAL DE MUSICA DE PIQUET CARNEIRO/CE.",
+      "fonte": "Mapa Cultural CE",
+      "url": "https://mapacultural.secult.ce.gov.br/oportunidade/8628",
+      "encontrado_em": "2026-12-15",
+      "status": "notificado",
+      "prazo": {
+        "date": "2026-12-14 23:59:00.000000",
+        "timezone_type": 3,
+        "timezone": "America/Fortaleza"
+      },
+      "notas": ""
+    },
+    "1154ce33ffd8b603a919ee86dd273cda": {
+      "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 002/2026 – PREMIAÇÃO CULTURAL PARA RECONHECIMENTO, VALORIZAÇÃO E FORTALECIMENTO DA TRADIÇÃO DE BANDA DE MÚSICA EM MISSÃO VELHA/CE – PNAB – CICLO II",
+      "fonte": "Mapa Cultural CE",
+      "url": "https://mapacultural.secult.ce.gov.br/oportunidade/8582",
+      "encontrado_em": "2026-12-15",
+      "status": "notificado",
+      "prazo": {
+        "date": "2026-12-19 23:59:00.000000",
+        "timezone_type": 3,
+        "timezone": "America/Fortaleza"
+      },
+      "notas": ""
     }
   },
   "monitoramentos": {
@@ -2779,39 +2805,29 @@
       "fonte": "Secult-PB",
       "adicionado_em": "2026-03-27",
       "status": "pagina_alterada",
-      "hash_conteudo": "082de82d7d335a1ba8a9e207f6b6ae54"
+      "hash_conteudo": "f5ffaf070660e95a2cb722ac4a969117"
     }
   },
   "erros_ultima_execucao": [
     {
-      "fonte": "Secult-PB",
-      "erro": "Falha ao acessar Secult-PB",
-      "timestamp": "2026-12-14T04:04:53.484300"
-    },
-    {
-      "fonte": "Funesc-PB",
-      "erro": "Falha ao acessar Funesc-PB",
-      "timestamp": "2026-12-14T04:05:24.351549"
-    },
-    {
       "fonte": "Instituto Energisa",
       "erro": "Falha ao acessar Instituto Energisa",
-      "timestamp": "2026-12-14T04:05:24.520152"
+      "timestamp": "2026-12-15T10:28:36.650939"
     },
     {
       "fonte": "FUNJOPE",
       "erro": "Falha ao acessar FUNJOPE",
-      "timestamp": "2026-12-14T04:05:28.537404"
+      "timestamp": "2026-12-15T10:28:41.135818"
     },
     {
       "fonte": "Secult-PE",
       "erro": "Falha ao acessar Secult-PE",
-      "timestamp": "2026-12-14T04:05:32.236125"
+      "timestamp": "2026-12-15T10:28:43.563973"
     },
     {
       "fonte": "Mapa Cultural PE",
       "erro": "Falha ao acessar API Mapa Cultural PE",
-      "timestamp": "2026-12-14T04:06:02.894029"
+      "timestamp": "2026-12-15T10:29:13.916551"
     }
   ]
 }
