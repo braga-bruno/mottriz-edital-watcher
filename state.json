@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-22T19:46:32.704725",
+  "last_run": "2026-12-23T19:26:02.183362",
   "editais": {
     "55cfcb92d432fd80c7e880f0b4ed3bb1": {
       "titulo": "Campanha Quero Tocar – Festival Rock Sertão 25 Anos",
@@ -2849,6 +2849,37 @@
         "timezone": "America/Fortaleza"
       },
       "notas": ""
+    },
+    "f65e907259590a52d045a4bb9c03feb7": {
+      "titulo": "Sesc Paraíba lança edital de multilinguagens artísticas com inscrições abertas até 20 de abril",
+      "fonte": "SESC-PB",
+      "url": "https://www.sescpb.com.br/sesc-paraiba-lanca-edital-de-multilinguagens-artisticas-com-inscricoes-abertas-ate-20-de-abril/",
+      "encontrado_em": "2026-12-23",
+      "status": "notificado",
+      "prazo": null,
+      "notas": ""
+    },
+    "fed0f25ce49fa32f854af2c5b18ac574": {
+      "titulo": "Sesc Paraíba lança edital para seleção de espetáculos, oficinas, curadores e profissionais da cena artística nordestina",
+      "fonte": "SESC-PB",
+      "url": "https://www.sescpb.com.br/sesc-paraiba-lanca-edital-para-selecao-de-espetaculos-oficinas-curadores-e-profissionais-da-cena-artistica-nordestina/",
+      "encontrado_em": "2026-12-23",
+      "status": "notificado",
+      "prazo": null,
+      "notas": ""
+    },
+    "41a513f4c054f11eb021d9eda094b807": {
+      "titulo": "Edital para seleção de obras artísticas para a Edição 78 do Salão de Abril - 2027",
+      "fonte": "Mapa Cultural CE",
+      "url": "https://mapacultural.secult.ce.gov.br/oportunidade/8645",
+      "encontrado_em": "2026-12-23",
+      "status": "notificado",
+      "prazo": {
+        "date": "2027-01-24 23:59:00.000000",
+        "timezone_type": 3,
+        "timezone": "America/Fortaleza"
+      },
+      "notas": ""
     }
   },
   "monitoramentos": {
@@ -2857,24 +2888,24 @@
       "fonte": "Secult-PB",
       "adicionado_em": "2026-03-27",
       "status": "pagina_alterada",
-      "hash_conteudo": "7486de0d68ad1869dd29c74618068177"
+      "hash_conteudo": "8cffd2a542d040a2dc8c60509b66578e"
     }
   },
   "erros_ultima_execucao": [
     {
       "fonte": "Instituto Energisa",
       "erro": "Falha ao acessar Instituto Energisa",
-      "timestamp": "2026-12-22T19:46:22.503444"
+      "timestamp": "2026-12-23T19:25:32.739148"
     },
     {
       "fonte": "FUNJOPE",
       "erro": "Falha ao acessar FUNJOPE",
-      "timestamp": "2026-12-22T19:46:26.080081"
+      "timestamp": "2026-12-23T19:25:52.635874"
     },
     {
       "fonte": "Secult-PE",
       "erro": "Falha ao acessar Secult-PE",
-      "timestamp": "2026-12-22T19:46:28.677886"
+      "timestamp": "2026-12-23T19:25:55.473626"
     }
   ]
 }
